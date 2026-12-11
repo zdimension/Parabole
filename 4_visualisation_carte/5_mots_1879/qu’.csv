@@ -1,0 +1,84 @@
+mot,verset,parabole,lieu,place_type,geonames,longitude,latitude
+qu’,13,wall-1255-4,Malmedy,settlement,2791834,6.02794,50.42686
+qu’,13,wall-1255-6,Mons,settlement,2790869,3.95229,50.45413
+qu’,13,arto-1238-9,Carvin,settlement,3028486,2.95815,50.49235
+qu’,13,arto-1238-10,Saint-Omer,settlement,2977845,2.26091,50.74834
+qu’,13,wall-1255-11,Neufchateau,settlement,2790286,5.43535,49.84074
+qu’,13,fran-1270-17,Giromagny,settlement,3015958,6.82733,47.74272
+qu’,13,fran-1270-20,Vesoul,settlement,2969562,6.14251,47.62604
+qu’,13,fran-1270-21,Champlitte,settlement,3027082,5.51539,47.61525
+qu’,13,bour-1247-23,Morvant,settlement,2991652,4,47.08333
+qu’,13,limo-1246-25,La Valette,settlement,2968866,0.27923,45.48254
+qu’,13,poit-1241-28,La Valette,settlement,2968866,0.27923,45.48254
+qu’,13,poit-1241-29,Marennes,settlement,2995854,-1.10514,45.82268
+qu’,13,poit-1241-30,Monségur,settlement,2993209,0.08063,44.65057
+qu’,13,limo-1246-32,La Valette,settlement,2968866,0.27923,45.48254
+qu’,13,limo-1246-33,Nontron,settlement,2990140,0.66168,45.52957
+qu’,13,lang-1309-34,Sarlat,settlement,2976007,1.21656,44.88902
+qu’,13,lang-1309-40,Rodez,settlement,2983154,2.57338,44.35258
+qu’,13,lang-1309-44,Pamiers,settlement,2988670,1.61079,43.1165
+qu’,13,lang-1309-54,Tarn,region,2973362,2.16317,43.7817
+qu’,13,auve-1239-57,Le-Puy-en-Velay,settlement,3002465,3.88523,45.04366
+qu’,13,prov-1235-60,Nîmes,settlement,2990363,4.35788,43.83665
+qu’,13,prov-1235-61,Uzès,settlement,6431469,4.41972,44.0125
+qu’,13,viva-1235-69,Die,settlement,3021435,5.37033,44.7536
+qu’,13,viva-1235-77,Seyne,settlement,2974661,6.35634,44.35042
+qu’,13,prov-1235-85,Marseille,settlement,2995469,5.38107,43.29695
+k’,13,camb-1242-7,Cambrai,settlement,3029030,3.23472,50.17596
+k’,13,viva-1235-76,Geneve,settlement,2660646,6.14569,46.20222
+que,13,lorr-1242-12,Onville,settlement,2989497,5.96915,49.01665
+que,13,lorr-1242-15,GérardMer,settlement,3016274,6.87787,48.07346
+que,13,limo-1246-35,Confolens,settlement,3023919,0.67195,46.01311
+que,13,auve-1239-38,Saint-Amant-Tallende,settlement,2981816,3.10788,45.669
+que,13,prov-1235-62,Marseille,settlement,2995469,5.38107,43.29695
+que,13,fran-1269-71,Saint-Maurice,settlement,2658864,7.0032,46.21826
+que,13,fran-1269-72,Estavayer-le-Lac,settlement,2660851,6.8465,46.84876
+que,13,prov-1235-86,Escragnolles,settlement,6446703,6.78333,43.73083
+q,13,lorr-1242-14,Vaudémont,settlement,2970530,6.05622,48.41692
+quét,13,alem-1243-16,Altkirch,settlement,3038012,7.23954,47.62417
+qui,13,fran-1270-22,Besançon,settlement,3033123,6.01815,47.24878
+ke,13,poit-1241,Confolens,settlement,3023919,0.67195,46.01311
+qué,13,limo-1246-37,Saint-Yrieix,settlement,2976546,1.20329,45.5145
+qué,13,lang-1309-56,Montpellier,settlement,2992166,3.87635,43.61093
+qué,13,viva-1235-58,Privas,settlement,2985290,4.59918,44.735
+qué,13,prov-1235-63,Var,region,2970749,6.29145,43.4586
+què,13,lang-1309-46,Haute Garonne,region,3013767,1.22191,43.38724
+siou,13,lang-1309-55,Lozère,region,2997288,3.5,44.5
+quol’,13,viva-1235-59,Annonay,settlement,3037514,4.6707,45.23992
+qu,13,viva-1235-66,Nyons,settlement,2989819,5.14052,44.36082
+q’,13,lang-1309-80,Alès,settlement,3038224,4.08082,44.12489
+mâgot,13,norm-1245-84,Normandie,region,2990109,,
+qu’,17,alem-1243-16,Altkirch,settlement,3038012,7.23954,47.62417
+qu’,17,fran-1270-17,Giromagny,settlement,3015958,6.82733,47.74272
+qu’,17,fran-1270,Champagney,settlement,3027237,6.68173,47.70504
+qu’,17,fran-1270-21,Champlitte,settlement,3027082,5.51539,47.61525
+qu’,17,bour-1247-23,Morvant,settlement,2991652,4,47.08333
+qu’,17,poit-1241,Confolens,settlement,3023919,0.67195,46.01311
+qu’,17,poit-1241-26,Saintes,settlement,2980340,-0.63489,45.74742
+qu’,17,poit-1241-28,La Valette,settlement,2968866,0.27923,45.48254
+qu’,17,limo-1246-31,Motte-Landeron,settlement,3008042,0.06097,44.55834
+qu’,17,limo-1246-35,Confolens,settlement,3023919,0.67195,46.01311
+qu’,17,prov-1235-86,Escragnolles,settlement,6446703,6.78333,43.73083
+qu’,17,fran-1270-88,Delemont,settlement,2661035,7.34453,47.36493
+que,17,fran-1270-22,Besançon,settlement,3033123,6.01815,47.24878
+que,17,limo-1246-25,La Valette,settlement,2968866,0.27923,45.48254
+que,17,auve-1239-38,Saint-Amant-Tallende,settlement,2981816,3.10788,45.669
+que,17,lang-1309-40,Rodez,settlement,2983154,2.57338,44.35258
+que,17,lang-1309-47,Foix,settlement,3018174,1.60705,42.96535
+que,17,lang-1309-48,Andorre,region,3041565,1.58333,42.55
+que,17,viva-1235-58,Privas,settlement,2985290,4.59918,44.735
+que,17,viva-1235-59,Annonay,settlement,3037514,4.6707,45.23992
+que,17,prov-1235-62,Marseille,settlement,2995469,5.38107,43.29695
+que,17,lang-1309-80,Alès,settlement,3038224,4.08082,44.12489
+que,17,prov-1235-85,Marseille,settlement,2995469,5.38107,43.29695
+k’,17,camb-1242-7,Cambrai,settlement,3029030,3.23472,50.17596
+k’,17,viva-1235-76,Geneve,settlement,2660646,6.14569,46.20222
+qui,17,arto-1238-10,Saint-Omer,settlement,2977845,2.26091,50.74834
+qui,17,wall-1255-11,Neufchateau,settlement,2790286,5.43535,49.84074
+qui,17,lorr-1242-12,Onville,settlement,2989497,5.96915,49.01665
+qui,17,lorr-1242-14,Vaudémont,settlement,2970530,6.05622,48.41692
+qué,17,lang-1309-34,Sarlat,settlement,2976007,1.21656,44.88902
+qué,17,lang-1309-51,Carcassonne,settlement,3028641,2.34863,43.21649
+qué,17,prov-1235-60,Nîmes,settlement,2990363,4.35788,43.83665
+qué,17,viva-1235-69,Die,settlement,3021435,5.37033,44.7536
+què,17,lang-1309-46,Haute Garonne,region,3013767,1.22191,43.38724
