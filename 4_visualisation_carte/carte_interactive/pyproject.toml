@@ -1,0 +1,13 @@
+[project]
+name = "carte-interactive"
+version = "0.1.0"
+description = "Interactive map of the dialect forms of the Parabole on ALF maps"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "pillow",
+    "scipy",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Parabole - carte interactive</title>
+<script src="https://cdn.jsdelivr.net/npm/openseadragon@6.1.1/build/openseadragon/openseadragon.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; display: flex; height: 100dvh; font: 14px Tahoma; color: #222; }
+
+  #panel {
+    width: 300px; flex: none; overflow-y: auto; padding: 12px; background: #fff; border-right: 1px solid #ccc;
+
+    h1 { font-size: 16px; margin: 0 0 12px; text-wrap: balance; }
+    label {
+      display: block; margin-block: 10px 3px; font-weight: 600; font-size: 12px; color: #555;
+      a { font-weight: normal; }
+    }
+    :is(select, input[type=text]) { width: 100%; padding: 4px; font: inherit; }
+    option.no-map { color: #999; font-style: italic; }  /* for the CSVs with no matching ALF map*/
+    .row {
+      display: flex; gap: 8px; align-items: center; margin-top: 8px;
+      label { margin: 0; font-weight: normal; color: inherit; }
+    }
+  }
+
+  #status {
+    margin-top: 10px; font-size: 12px; color: #555; white-space: pre-line;
+    &.error { color: #b00; }
+  }
+
+  #legend {
+    margin-top: 10px;
+    div {
+      display: flex; align-items: center; gap: 6px; padding: 2px 4px; cursor: pointer; border-radius: 3px;
+      &:hover { background: #e8e4da; }
+      &.masked { opacity: .35; text-decoration: line-through; }
+    }
+    i { width: 11px; height: 11px; border-radius: 50%; flex: none; border: 1px solid #fff; box-shadow: 0 0 0 1px #0005; }
+    span { flex: 1; overflow-wrap: anywhere; }
+    small { color: #777; }
+  }
+
+  #map {
+    flex: 1; background: #ddd; position: relative;
+    /* over the map while it is being calibrated and opened */
+    #loading {
+      position: absolute; inset: 0; z-index: 10; display: grid; place-items: center; cursor: progress;
+      background: #6669; color: #fff; font-size: 22px; text-shadow: 0 1px 3px #0009;
+      &[hidden] { display: none; }
+    }
+  }
+
+  /* points on the map (OpenSeadragon overlays): a dot <i> and a label <span> */
+  .pt {
+    width: 0; height: 0;
+    i { position: absolute; left: -6px; top: -6px; width: 12px; height: 12px; border-radius: 50%;
+        background: var(--c); border: 1.5px solid #fff; box-shadow: 0 0 0 1px #0006; }
+    span { position: absolute; left: 9px; top: -0.65em; white-space: nowrap; font-size: var(--label-size, 13px);
+           padding: 0 3px; border-radius: 3px; background: #fffc; color: #123; line-height: 1.3; }
+    i, span { translate: var(--dx, 0px) var(--dy, 0px); }
+    &.left span { left: auto; right: 9px; }
+    &.faded { opacity: .15; }
+    &.masked { visibility: hidden; }  /* OpenSeadragon overrides display: block at each redraw so we have to use visibility */
+    /* "étiquettes" unchecked: labels hidden (:where() keeps the specificity low, so hovering still shows them) */
+    :where(body:has(#showLabels:not(:checked))) & span { display: none; }
+    &:hover {
+      z-index: 10;
+      span { display: block; background: #fff; outline: 1px solid #0004; }
+    }
+  }
+</style>
+</head>
+<body>
+<div id="panel">
+  <h1>Outil de visualisation des données Parabole sur fonds de carte ALF</h1>
+
+  <label for="dataset">Données (CSV)</label>
+  <select id="dataset"></select>
+
+  <label for="alfMap">Carte de l'ALF (fond) <a href="#" id="resetMap" hidden>- réinitialiser</a></label>
+  <select id="alfMap"></select>
+
+  <label for="labelColumn">Étiquette</label>
+  <select id="labelColumn"></select>
+
+  <label for="colorColumn">Couleur selon</label>
+  <select id="colorColumn"></select>
+
+  <label for="highlight">Mettre en évidence (regex)</label>
+  <input type="text" id="highlight" placeholder="e.g. ^dz, j[oô]">
+
+  <div class="row">
+    <input type="checkbox" id="showLabels" checked><label for="showLabels">étiquettes</label>
+    <input type="range" id="labelSize" min="9" max="28" value="13" title="taille des étiquettes">
+  </div>
+  <div class="row">
+    <label for="opacity">fond</label>
+    <input type="range" id="opacity" min="10" max="100" value="100" title="opacité de la carte">
+  </div>
+
+  <div id="status"></div>
+  <div id="legend"></div>
+</div>
+<div id="map"><div id="loading">Chargement ...</div></div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
