@@ -14325,7 +14325,6 @@
                     <rdg wit="#viva-1235-75">ù</rdg>
                     <rdg wit="#roma-1326-77 #roma-1326-78">in</rdg>
                 </app><app>
-                    <rdg wit="#stan-1290-1">doigt </rdg><rdg wit="#stan-1290-1">doigt</rdg>
                     <rdg wit="#auve-1239-2 #prov-1235-61 #prov-1235-63 #viva-1235-65">soun</rdg>
                     <rdg wit="#wall-1255-3 #wall-1255-5 #wall-1255-6">s’</rdg>
                     <rdg wit="#camb-1242-7">sin</rdg>
@@ -14343,10 +14342,10 @@
                     <rdg wit="#roma-1326-78">sees</rdg>
                     <rdg wit="#prov-1235-83">rou</rdg>
                 </app><app>
+                    <rdg wit="#stan-1290-1">doigt </rdg><rdg wit="#stan-1290-1 #wall-1255-5 #wall-1255-6 #alem-1243-16 #fran-1270-17 #fran-1270-18 #fran-1270-22">doigt</rdg>
                     <rdg wit="#auve-1239-2 #bour-1247-23 #poit-1241-29 #limo-1246-31 #lang-1309-34 #lang-1309-39 #lang-1309-40 #lang-1309-41 #lang-1309-52 #lang-1309-53 #lang-1309-54 #viva-1235-58 #prov-1235-62 #viva-1235-68 #prov-1235-82">det</rdg>
                     <rdg wit="#wall-1255-3">deugt</rdg>
                     <rdg wit="#wall-1255-4">deut</rdg>
-                    <rdg wit="#wall-1255-5 #wall-1255-6 #alem-1243-16 #fran-1270-17 #fran-1270-18 #fran-1270-22">doigt</rdg>
                     <rdg wit="#camb-1242-7">daut</rdg>
                     <rdg wit="#arto-1238-8">douo</rdg>
                     <rdg wit="#arto-1238-9 #fran-1270-21">do</rdg>
@@ -14361,7 +14360,7 @@
                     <rdg wit="#poit-1241-26 #lang-1309-56 #prov-1235-63">dét</rdg>
                     <rdg wit="#poit-1241-30 #limo-1246-35 #fran-1269-71">dey</rdg>
                     <rdg wit="#limo-1246-33 #limo-1246-37 #viva-1235-59 #prov-1235-60 #prov-1235-64 #viva-1235-65 #viva-1235-66 #viva-1235-67 #lang-1309-79">dé</rdg>
-                    <rdg wit="#limo-1246-36">dcïset</rdg>
+                    <rdg wit="#limo-1246-36">deïset</rdg>
                     <rdg wit="#auve-1239-38 #viva-1235-70">de</rdg>
                     <rdg wit="#limo-1246-42 #gasc-1240-43 #lang-1309-46 #lang-1309-47 #lang-1309-48 #fran-1270-73">dit</rdg>
                     <rdg wit="#lang-1309-44 #lang-1309-45 #cata-1291-49 #lang-1309-51">ma</rdg>
